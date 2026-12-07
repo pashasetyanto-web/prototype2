@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kitchen Book — Mengenal Peralatan Dapur</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fredoka:wght@500;600;700&display=swap');
+:root{--cream:#fff8e8;--paper:#fffdf4;--green:#718b3d;--deep:#40562d;--orange:#e7a34d;--coral:#d9785c;--ink:#39382e;--muted:#777363;--line:#e9dfc7;--shadow:0 10px 30px #6b573018}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif;background-image:radial-gradient(#d9cba6 0.7px,transparent .7px);background-size:14px 14px}
+button{font:inherit;cursor:pointer}.wrap{width:min(1080px,92%);margin:auto}
+header{padding:18px 0;display:flex;justify-content:space-between;align-items:center;gap:14px}.brand{font-family:Fredoka,cursive;color:var(--deep);font-size:1.25rem;letter-spacing:.3px}.brand span{color:var(--coral)}nav{display:flex;gap:8px;flex-wrap:wrap}nav a{color:var(--deep);text-decoration:none;font-size:.88rem;font-weight:700;padding:9px 13px;border-radius:20px}nav a:hover{background:#e9edda}
+.hero{background:var(--paper);border:2px solid #efe4c8;border-radius:28px;padding:clamp(22px,5vw,54px);position:relative;overflow:hidden;box-shadow:var(--shadow);display:grid;grid-template-columns:1.1fr .9fr;gap:20px;align-items:center}
+.eyebrow{color:var(--coral);font-weight:800;font-size:.75rem;letter-spacing:2px;text-transform:uppercase}.hero h1{font:700 clamp(2.4rem,6vw,4.6rem)/.98 Fredoka,cursive;color:var(--green);margin:13px 0}.hero h1 span{color:var(--orange)}.hero p{line-height:1.7;color:var(--muted);max-width:520px}.hero-art{min-height:260px;display:grid;place-items:center}.hero-art svg{width:min(100%,390px);filter:drop-shadow(0 12px 8px #7b633022)}
+.btn{border:0;border-radius:24px;padding:12px 19px;background:var(--green);color:white;font-weight:800;box-shadow:0 4px 0 #40562d;margin-top:10px}.btn:hover{transform:translateY(-1px)}.btn.secondary{background:#f0e5c9;color:var(--deep);box-shadow:0 4px 0 #d9c9a7}.section{padding:54px 0 12px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:20px}.section h2{font:600 clamp(1.8rem,4vw,2.5rem) Fredoka;color:var(--deep);margin:0}.section-head p{color:var(--muted);margin:5px 0 0}.count{background:#e9edda;color:var(--deep);padding:8px 13px;border-radius:18px;font-size:.8rem;font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:var(--paper);border:1.5px solid var(--line);border-radius:20px;padding:15px;box-shadow:var(--shadow);transition:.2s}.card:hover{transform:translateY(-3px)}.art{height:155px;background:#f6efd9;border-radius:15px;display:grid;place-items:center;margin-bottom:13px;overflow:hidden}.art svg{width:95%;height:95%}.tag{display:inline-block;background:#edf0df;color:var(--deep);padding:5px 9px;border-radius:12px;font-size:.7rem;font-weight:800;letter-spacing:.4px}.card h3{font:600 1.25rem Fredoka;margin:9px 0 5px;color:var(--deep)}.card p{font-size:.88rem;line-height:1.55;color:var(--muted);margin:7px 0}.detail{border-top:1px dashed var(--line);padding-top:9px;margin-top:9px;font-size:.84rem;line-height:1.55}.detail b{color:var(--coral)}
+.note{background:#f5edcf;border-left:5px solid var(--orange);border-radius:12px;padding:14px 16px;line-height:1.6;color:#665a3f;margin-top:20px;font-size:.9rem}
+.quizbox{background:var(--paper);border:2px solid #efe4c8;border-radius:24px;padding:clamp(18px,4vw,34px);box-shadow:var(--shadow);max-width:760px;margin:auto}.quiz-top{display:flex;justify-content:space-between;gap:12px;align-items:center;color:var(--muted);font-size:.85rem;font-weight:700}.progress{height:9px;background:#eee6d4;border-radius:10px;margin:15px 0 25px;overflow:hidden}.bar{height:100%;width:0;background:var(--green);transition:.3s}.question{font:600 1.4rem/1.3 Fredoka;color:var(--deep);margin:0 0 18px}.answers{display:grid;gap:10px}.answer{background:#fffaf0;border:1.5px solid var(--line);border-radius:13px;padding:13px 15px;text-align:left;color:var(--ink);font-weight:600}.answer:hover{border-color:var(--green);background:#f4f5e9}.answer.selected{border-color:var(--green);background:#eaf0dc}.quiz-actions{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:20px}.result{text-align:center;padding:20px}.score{font:700 3.8rem Fredoka;color:var(--green);margin:8px}.review{text-align:left;background:#f8f1df;border-radius:14px;padding:13px;margin:10px 0;font-size:.88rem;line-height:1.5}.hidden{display:none!important}footer{text-align:center;color:var(--muted);padding:45px 0 30px;font-size:.8rem}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.hero-art{min-height:190px}.hero-art svg{max-width:290px}.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){header{align-items:flex-start;flex-direction:column}.grid{grid-template-columns:1fr}.art{height:175px}.section{padding-top:40px}.section-head{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="brand">KITCHEN<span>BOOK</span> ✦</div><nav><a href="#beranda">Beranda</a><a href="#materi">Materi</a><a href="#kuis">Kuis</a></nav></header>
+<main>
+<section class="hero" id="beranda">
+<div><div class="eyebrow">Buku belajar kuliner • kelas X</div><h1>Let's Meet the<br><span>Kitchen Tools!</span></h1><p>Yuk, kenali peralatan dapur yang sering digunakan di dunia kuliner. Pelajari nama, fungsi, dan cara menggunakannya dengan tepat agar kegiatan memasak menjadi lebih mudah dan aman.</p><a href="#materi"><button class="btn">Mulai belajar ✦</button></a></div>
+<div class="hero-art">
+<svg viewBox="0 0 400 300" aria-label="Ilustrasi panci dan peralatan dapur" role="img">
+<ellipse cx="205" cy="265" rx="150" ry="16" fill="#d9cba6"/>
+<path d="M98 130h214l-18 105q-4 20-24 20H140q-20 0-24-20z" fill="#9ba2a6" stroke="#667078" stroke-width="7"/>
+<path d="M98 150H60q-25 0-22 32t31 32h38M312 150h38q25 0 22 32t-31 32h-38" fill="none" stroke="#667078" stroke-width="13" stroke-linecap="round"/>
+<path d="M88 126q8-22 25-22h183q17 0 25 22" fill="#737d83" stroke="#59636a" stroke-width="7"/>
+<path d="M175 102V80q0-14 15-14h30q15 0 15 14v22" fill="#9a7047" stroke="#765334" stroke-width="6"/>
+<path d="M145 153v74M173 155v76M270 155v72" stroke="#cbd0d0" stroke-width="7" opacity=".8"/>
+<path d="M110 91l-35-63q-6-12 7-18t19 5l34 62" fill="#e7a34d" stroke="#bd7935" stroke-width="5"/>
+<path d="M280 93l38-66q7-11 19-4t4 19l-37 64" fill="#718b3d" stroke="#526d2d" stroke-width="5"/>
+<path d="M205 95V20" stroke="#d9785c" stroke-width="9" stroke-linecap="round"/><path d="M194 22q11-18 22 0" fill="none" stroke="#d9785c" stroke-width="7" stroke-linecap="round"/>
+<path d="M62 75q-15-22 4-34M344 65q18-20 4-37" stroke="#e7a34d" stroke-width="5" fill="none" stroke-linecap="round"/>
+<circle cx="85" cy="236" r="7" fill="#f6d78b"/><circle cx="318" cy="239" r="7" fill="#f6d78b"/>
+</svg></div></section>
+<section class="section" id="materi">
+<div class="section-head"><div><div class="eyebrow">Explore the tools</div><h2>Kenali Peralatan Dapur</h2><p>Pilih dan pelajari peralatan beserta fungsi utamanya.</p></div><span class="count">12 PERALATAN</span></div>
+<div class="grid" id="toolGrid"></div>
+<div class="note"><b>Ingat!</b> Gunakan peralatan sesuai fungsinya. Perhatikan kebersihan, kondisi alat, dan petunjuk keselamatan sebelum mulai bekerja di dapur.</div>
+</section>
+<section class="section" id="kuis">
+<div class="section-head"><div><div class="eyebrow">Check your understanding</div><h2>Mini Quiz Time!</h2><p>Jawab 5 pertanyaan untuk menguji pemahamanmu.</p></div><span class="count">5 SOAL</span></div>
+<div class="quizbox">
+<div id="quizArea">
+<div class="quiz-top"><span id="qCount">Soal 1 dari 5</span><span id="answered">0/5 terjawab</span></div><div class="progress"><div class="bar" id="bar"></div></div>
+<h3 class="question" id="question"></h3><div class="answers" id="answers"></div>
+<div class="quiz-actions"><button class="btn secondary" id="prev" type="button">← Sebelumnya</button><button class="btn" id="next" type="button">Berikutnya →</button></div>
+</div>
+<div class="result hidden" id="result"></div>
+</div>
+</section>
+</main>
+<footer>Made for curious young chefs ✦ KITCHENBOOK</footer>
+</div>
+<script>
+const tools=[
+{name:"Chef's Knife",type:"Cutting tools",desc:"Pisau utama dengan bilah lebar dan tajam. Digunakan untuk berbagai pekerjaan memotong.",use:"Memotong, mengiris, mencincang, dan memotong sayuran maupun bahan pangan lainnya.",care:"Cuci dan keringkan setelah digunakan. Simpan pada tempat pisau agar aman.",color:"#d9dfe0",shape:"knife"},
+{name:"Cutting Board",type:"Cutting tools",desc:"Alas datar untuk meletakkan bahan saat dipotong. Tersedia dari plastik atau kayu.",use:"Melindungi meja kerja dan membantu proses memotong bahan lebih stabil.",care:"Cuci setelah digunakan. Pisahkan alas untuk bahan mentah dan siap santap.",color:"#d9b987",shape:"board"},
+{name:"Peeler",type:"Preparation tools",desc:"Alat kecil dengan mata pisau khusus untuk mengupas kulit tipis bahan pangan.",use:"Mengupas kulit kentang, wortel, mentimun, dan buah tertentu.",care:"Bersihkan bagian mata pisau dengan hati-hati lalu keringkan.",color:"#9ba8a8",shape:"peeler"},
+{name:"Mixing Bowl",type:"Preparation tools",desc:"Wadah berbentuk mangkuk yang tersedia dalam berbagai ukuran dan bahan.",use:"Mencampur adonan, mengocok telur, menampung bahan, dan mengaduk salad.",care:"Pilih ukuran sesuai kebutuhan dan pastikan wadah bersih serta kering.",color:"#b9c7c9",shape:"bowl"},
+{name:"Whisk",type:"Preparation tools",desc:"Alat pengocok dengan beberapa kawat melengkung yang menyatu pada gagang.",use:"Mengocok telur, mencampur saus, dan memasukkan udara ke dalam adonan.",care:"Bersihkan sela-sela kawat setelah digunakan.",color:"#aab5b6",shape:"whisk"},
+{name:"Spatula",type:"Cooking tools",desc:"Alat dengan ujung pipih yang dapat terbuat dari silikon, kayu, atau logam.",use:"Mengaduk, membalik, mengangkat, atau meratakan bahan saat memasak.",care:"Gunakan bahan spatula yang sesuai dengan permukaan alat masak.",color:"#d9785c",shape:"spatula"},
+{name:"Ladle (Sendok Sayur)",type:"Cooking tools",desc:"Sendok besar dan cekung dengan gagang panjang.",use:"Mengambil dan menuangkan sup, kuah, saus, atau cairan makanan.",care:"Bersihkan bagian cekung dan gagangnya setelah digunakan.",color:"#9ba8a8",shape:"ladle"},
+{name:"Tongs (Penjepit)",type:"Cooking tools",desc:"Alat penjepit dengan dua lengan yang dapat dibuka dan ditutup.",use:"Menjepit, membalik, dan memindahkan makanan saat proses memasak.",care:"Pastikan bagian penjepit bersih dan tidak longgar.",color:"#aab5b6",shape:"tongs"},
+{name:"Frying Pan",type:"Cooking equipment",desc:"Wajan datar dengan sisi rendah dan satu gagang panjang.",use:"Menggoreng dengan sedikit minyak, menumis, dan memasak telur.",care:"Gunakan alat masak yang sesuai dengan jenis lapisan wajan.",color:"#777f83",shape:"pan"},
+{name:"Saucepan",type:"Cooking equipment",desc:"Panci relatif kecil dengan sisi cukup tinggi dan satu gagang panjang.",use:"Merebus air, membuat saus, memanaskan susu, dan memasak porsi kecil.",care:"Gunakan pegangan dengan hati-hati karena dapat menjadi panas.",color:"#9ba8a8",shape:"sauce"},
+{name:"Stockpot",type:"Cooking equipment",desc:"Panci tinggi dan besar dengan dua pegangan di sisi kanan dan kiri.",use:"Membuat kaldu, merebus pasta, sup, atau makanan dalam jumlah banyak.",care:"Jangan mengisi terlalu penuh dan gunakan pelindung tangan saat mengangkat.",color:"#929ca1",shape:"pot"},
+{name:"Oven",type:"Cooking equipment",desc:"Peralatan pemanas tertutup yang mengolah makanan menggunakan udara panas.",use:"Memanggang atau membakar roti, cake, pastry, dan hidangan panggang.",care:"Gunakan sarung tangan tahan panas dan ikuti petunjuk pengoperasian.",color:"#8f969a",shape:"oven"}
+];
+function art(s){let common=`<svg viewBox="0 0 240 150" role="img" aria-label="Ilustrasi ${s}">`;let x="";
+switch(s){
+case"knife":x=`<path d="M40 94L160 32q22-11 35-2l-13 23L64 111q-17 7-24-7z" fill="#dfe5e5" stroke="#647078" stroke-width="4"/><path d="M42 99l-24 18q-8 8 1 17l15 7q9 4 16-4l24-27" fill="#b97843" stroke="#765334" stroke-width="4"/>`;break;
+case"board":x=`<rect x="32" y="28" width="176" height="100" rx="17" fill="#d9b987" stroke="#9b7448" stroke-width="5"/><path d="M49 45h140M49 112h140" stroke="#efdab4" stroke-width="3" opacity=".7"/><circle cx="188" cy="45" r="5" fill="#9b7448"/>`;break;
+case"peeler":x=`<path d="M112 78l-46 56q-8 10-17 2l-8-8q-8-8 1-17l47-53" fill="#d9785c" stroke="#a74e3b" stroke-width="4"/><path d="M85 57l45-38q13-10 24 2l5 6q8 12-4 22l-44 36z" fill="#b9c5c6" stroke="#657276" stroke-width="4"/><path d="M128 24l22 26" stroke="#657276" stroke-width="5"/>`;break;
+case"bowl":x=`<path d="M34 52h172l-18 65q-6 20-28 20H80q-22 0-28-20z" fill="#b9c7c9" stroke="#718184" stroke-width="5"/><path d="M45 59q74 22 150 0" fill="none" stroke="#e9f0ee" stroke-width="5"/>`;break;
+case"whisk":x=`<path d="M120 82l-5 56" stroke="#a8794b" stroke-width="10" stroke-linecap="round"/>${[0,1,2,3,4].map(i=>`<path d="M115 83Q${65+i*25} 35 ${105+i*7} 19" fill="none" stroke="#8c999a" stroke-width="4"/>`).join("")}`;break;
+case"spatula":x=`<path d="M115 82l-3 60" stroke="#a8794b" stroke-width="10" stroke-linecap="round"/><path d="M75 18q-15 0-16 19l-3 42q-1 16 16 16h64q17 0 16-16l-3-42q-1-19-16-19z" fill="#d9785c" stroke="#a74e3b" stroke-width="4"/>`;break;
+case"ladle":x=`<path d="M119 76l9 68" stroke="#a8794b" stroke-width="9" stroke-linecap="round"/><path d="M79 49q0-27 34-27t34 27q0 36-34 36T79 49z" fill="#b9c7c9" stroke="#687679" stroke-width="5"/>`;break;
+case"tongs":x=`<path d="M76 23Q50 72 102 135M164 23Q190 72 138 135" fill="none" stroke="#899596" stroke-width="9" stroke-linecap="round"/><path d="M76 23q-10-15-22-3M164 23q10-15 22-3" fill="none" stroke="#899596" stroke-width="8" stroke-linecap="round"/>`;break;
+case"pan":x=`<path d="M160 78l60-24" stroke="#765334" stroke-width="13" stroke-linecap="round"/><path d="M30 62h143l-13 58q-5 17-22 17H65q-17 0-22-17z" fill="#737d82" stroke="#515c62" stroke-width="5"/><path d="M42 67h120" stroke="#bfc7c8" stroke-width="5"/>`;break;
+case"sauce":x=`<path d="M146 77l67-12" stroke="#765334" stroke-width="12" stroke-linecap="round"/><path d="M35 55h126l-12 75q-3 13-17 13H64q-14 0-17-13z" fill="#aab5b8" stroke="#657276" stroke-width="5"/><path d="M35 55q63 12 126 0" fill="none" stroke="#e2e7e5" stroke-width="5"/>`;break;
+case"pot":x=`<path d="M55 54h130l-12 81q-3 13-18 13H85q-15 0-18-13z" fill="#9ba8ad" stroke="#657276" stroke-width="5"/><path d="M55 70H27q-15 0-15 17t15 17h39M185 70h28q15 0 15 17t-15 17h-39" fill="none" stroke="#657276" stroke-width="9"/><path d="M85 52V40q0-12 12-12h46q12 0 12 12v12" fill="#737d82" stroke="#515c62" stroke-width="4"/>`;break;
+case"oven":x=`<rect x="42" y="13" width="156" height="130" rx="12" fill="#929ca1" stroke="#59656b" stroke-width="5"/><rect x="58" y="48" width="124" height="77" rx="6" fill="#424d52" stroke="#d1d5d2" stroke-width="4"/><rect x="70" y="60" width="100" height="54" rx="4" fill="#d5a45b"/><path d="M72 104q45-48 96 0" fill="none" stroke="#f7d18a" stroke-width="5"/><circle cx="75" cy="30" r="6" fill="#e7a34d"/><circle cx="100" cy="30" r="6" fill="#e7a34d"/>`;break;
+}return common+`<ellipse cx="120" cy="143" rx="88" ry="5" fill="#cdbf9e" opacity=".45"/>`+x+"</svg>"}
+document.getElementById('toolGrid').innerHTML=tools.map(t=>`<article class="card"><div class="art">${art(t.shape)}</div><span class="tag">${t.type}</span><h3>${t.name}</h3><p>${t.desc}</p><div class="detail"><b>Fungsi:</b> ${t.use}</div><div class="detail"><b>Perawatan:</b> ${t.care}</div></article>`).join('');
+const questions=[
+{q:"Alat yang digunakan sebagai alas saat memotong bahan makanan adalah …",a:["Mixing bowl","Cutting board","Whisk","Ladle"],c:1,e:"Cutting board menjadi alas agar bahan stabil dan meja kerja terlindungi."},
+{q:"Peralatan untuk mengocok telur dan mencampur saus adalah …",a:["Whisk","Tongs","Peeler","Stockpot"],c:0,e:"Whisk memiliki kawat-kawat lentur untuk mengocok dan mencampur bahan."},
+{q:"Panci tinggi berukuran besar yang cocok untuk membuat kaldu disebut …",a:["Frying pan","Saucepan","Stockpot","Mixing bowl"],c:2,e:"Stockpot berkapasitas besar dan cocok untuk kaldu atau sup dalam jumlah banyak."},
+{q:"Alat penjepit untuk membalik atau memindahkan makanan saat memasak adalah …",a:["Spatula","Tongs","Chef's knife","Peeler"],c:1,e:"Tongs digunakan untuk menjepit, membalik, dan memindahkan makanan."},
+{q:"Peralatan yang menggunakan udara panas untuk memanggang cake dan roti adalah …",a:["Oven","Ladle","Cutting board","Frying pan"],c:0,e:"Oven mengolah makanan menggunakan panas di ruang tertutup."}
+];
+let current=0,answers=Array(questions.length).fill(null);
+const $=id=>document.getElementById(id);
+function render(){let q=questions[current];$('qCount').textContent=`Soal ${current+1} dari ${questions.length}`;$('answered').textContent=`${answers.filter(x=>x!==null).length}/${questions.length} terjawab`;$('bar').style.width=`${(current+1)/questions.length*100}%`;$('question').textContent=q.q;$('answers').innerHTML=q.a.map((a,i)=>`<button type="button" class="answer ${answers[current]===i?'selected':''}" data-i="${i}">${String.fromCharCode(65+i)}. ${a}</button>`).join('');document.querySelectorAll('.answer').forEach(b=>b.onclick=()=>{answers[current]=Number(b.dataset.i);render()});$('prev').disabled=current===0;$('prev').style.opacity=current===0?".45":"1";$('next').textContent=current===questions.length-1?"Lihat hasil":"Berikutnya →"}
+$('prev').onclick=()=>{if(current>0){current--;render()}};$('next').onclick=()=>{if(answers[current]===null){alert('Pilih salah satu jawaban terlebih dahulu, ya!');return}if(current<questions.length-1){current++;render()}else showResult()};
+function showResult(){let score=0;questions.forEach((q,i)=>{if(answers[i]===q.c)score++});$('quizArea').classList.add('hidden');$('result').classList.remove('hidden');$('result').innerHTML=`<div class="eyebrow">Quiz completed!</div><h2 style="font-family:Fredoka;color:var(--deep)">Hasil Belajarmu</h2><div class="score">${score*20}/100</div><p>Kamu menjawab benar <b>${score} dari 5 soal</b>.</p>${questions.map((q,i)=>`<div class="review"><b>${i+1}. ${q.q}</b><br>${answers[i]===q.c?'✅ Benar':'❌ Jawabanmu: '+q.a[answers[i]]}<br><b>Jawaban benar: ${q.a[q.c]}</b><br><span style="color:#6f6a59">${q.e}</span></div>`).join('')}<button class="btn" onclick="restart()">Ulangi kuis ↻</button>`}
+function restart(){answers=Array(questions.length).fill(null);current=0;$('result').classList.add('hidden');$('quizArea').classList.remove('hidden');render()}
+render();
+</script>
+</body>
+</html>
